@@ -1,0 +1,4014 @@
+{
+ "generated_at": "2026-12-11T13:51:53Z",
+ "window_start": "2026-12-11T00:00:00+00:00",
+ "window_end": "2026-12-17T23:59:59+00:00",
+ "events": [
+  {
+   "id": "poderio-market-edicion-navidena-20261211-las-palmas-de-gran-canaria",
+   "title": "Poderío Market: edición navideña",
+   "description": "Más de 20 marcas emergentes, del viernes (13:00) al domingo (20:00).",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos"
+   ],
+   "starts_at": "2026-12-11T08:00:00+00:00",
+   "ends_at": "2026-12-13T20:00:00+00:00",
+   "all_day": true,
+   "venue": "Hotel Cristina by Tigotan",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/poderio-market-regresa-a-las-palmas-con-su-edicion-navidena-mx67hdp8",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/poderio-market-regresa-a-las-palmas-con-su-edicion-navidena-mx67hdp8"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "visita-guiada-galdar-ciudad-navidad-20261211-galdar",
+   "title": "Visita guiada «Gáldar: Ciudad Navidad»",
+   "description": "Recorrido de unos 55 minutos por la villa decorada de Navidad. Sale de la parada de taxis.",
+   "category": "caminatas",
+   "subcategory": "patrimonio",
+   "tags": [
+    "patrimonio",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-11T17:00:00+00:00",
+   "ends_at": "2026-12-11T17:55:00+00:00",
+   "all_day": false,
+   "venue": "Gáldar",
+   "municipality": "Gáldar",
+   "lat": 28.145,
+   "lng": -15.6503,
+   "price_min": 5,
+   "price_max": 5,
+   "url": "https://calendarioeventos.com/evento/visita-guiada-por-galdar-ciudad-navidad",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/visita-guiada-por-galdar-ciudad-navidad"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-de-navidad-en-sardina-del-sur-20261211-santa-lucia-de-tirajana",
+   "title": "Mercado de Navidad en Sardina del Sur",
+   "description": "Mercado navideño en la Plaza de San Nicolás de Bari (11–13 dic).",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-11T17:00:00+00:00",
+   "ends_at": "2026-12-11T23:00:00+00:00",
+   "all_day": false,
+   "venue": "Sardina del Sur",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.847,
+   "lng": -15.443,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/market-mercado-de-navidad-en-sardina-del-sur",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/market-mercado-de-navidad-en-sardina-del-sur"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "teror-navidad-2026-cuentacuentos-parrandeo-y-musica-20261211-teror",
+   "title": "Teror, Navidad 2026: cuentacuentos, parrandeo y música",
+   "description": "Programa navideño con cuentacuentos, taller, parrandeo y música.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "folclore",
+    "infantil"
+   ],
+   "starts_at": "2026-12-11T17:00:00+00:00",
+   "ends_at": "2026-12-11T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de Nuestra Señora del Pino",
+   "municipality": "Teror",
+   "lat": 28.06,
+   "lng": -15.5475,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/teror-navidad-2026-11-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teror-navidad-2026-11-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "jornadas-el-espacio-heredado-y-el-mestizaje-canario-20261211-galdar",
+   "title": "Jornadas «El espacio heredado y el mestizaje canario»",
+   "description": "Conferencias y mesas de diálogo sobre Catalina Fernández Guanarteme.",
+   "category": "charlas",
+   "subcategory": "charla",
+   "tags": [
+    "charlas",
+    "patrimonio",
+    "cultura"
+   ],
+   "starts_at": "2026-12-11T17:30:00+00:00",
+   "ends_at": "2026-12-11T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Centro de Interpretación La Guancha",
+   "municipality": "Gáldar",
+   "lat": 28.145,
+   "lng": -15.6503,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/jornadas-el-espacio-heredado-y-el-mestizaje-canario",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/jornadas-el-espacio-heredado-y-el-mestizaje-canario"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "cata-la-miel-de-canarias-20261211-las-palmas-de-gran-canaria",
+   "title": "Cata «La miel de Canarias»",
+   "description": "Cata de mieles canarias.",
+   "category": "gastronomia",
+   "subcategory": "comida",
+   "tags": [
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-11T18:00:00+00:00",
+   "ends_at": "2026-12-11T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Mercado de Vegueta",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1027,
+   "lng": -15.4155,
+   "price_min": 25,
+   "price_max": 25,
+   "url": "https://calendarioeventos.com/evento/gastronomia-la-miel-de-canarias",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/gastronomia-la-miel-de-canarias"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mogan-en-navidad-concierto-de-la-banda-de-musica-20261211-mogan",
+   "title": "Mogán en Navidad: concierto de la Banda de Música",
+   "description": "Concierto navideño en la playa de Mogán.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "playa",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-11T18:00:00+00:00",
+   "ends_at": "2026-12-11T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Puerto de Mogán",
+   "municipality": "Mogán",
+   "lat": 27.817,
+   "lng": -15.763,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/mogan-navidad-2026-11-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/mogan-navidad-2026-11-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "arucas-en-navidad-ruta-teatralizada-y-rondas-20261211-arucas",
+   "title": "Arucas en Navidad: ruta teatralizada y rondas",
+   "description": "Ruta teatralizada, Noche Joven y rondas navideñas.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "teatro",
+    "folclore"
+   ],
+   "starts_at": "2026-12-11T18:00:00+00:00",
+   "ends_at": "2026-12-11T23:30:00+00:00",
+   "all_day": false,
+   "venue": "Casco de Arucas",
+   "municipality": "Arucas",
+   "lat": 28.1195,
+   "lng": -15.523,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/arucas-navidad-2026-11-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/arucas-navidad-2026-11-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "fiestas-de-playa-del-hombre-pasacalles-pregon-y-maldita-egb-20261211-telde",
+   "title": "Fiestas de Playa del Hombre: pasacalles, pregón y Maldita EGB",
+   "description": "Arranque de las fiestas con concierto de Maldita EGB.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "conciertos",
+    "playa"
+   ],
+   "starts_at": "2026-12-11T18:00:00+00:00",
+   "ends_at": "2026-12-11T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Playa del Hombre",
+   "municipality": "Telde",
+   "lat": 27.974,
+   "lng": -15.383,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiestas-populares-playa-del-hombre-pasacalles-pregon-y-maldita-egb",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiestas-populares-playa-del-hombre-pasacalles-pregon-y-maldita-egb"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "cueva-pintada-en-la-noche-sara-brito-20261211-galdar",
+   "title": "Cueva Pintada en la noche: Sara Brito",
+   "description": "Concierto en el parque arqueológico, en dos pases (19:00 y 20:00).",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "patrimonio",
+    "museos"
+   ],
+   "starts_at": "2026-12-11T19:00:00+00:00",
+   "ends_at": "2026-12-11T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Cueva Pintada",
+   "municipality": "Gáldar",
+   "lat": 28.1446,
+   "lng": -15.6557,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-cueva-pintada-en-la-noche-sara-brito",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-cueva-pintada-en-la-noche-sara-brito"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "la-ventana-poesia-musica-e-ilustracion-en-directo-20261211-telde",
+   "title": "«La ventana»: poesía, música e ilustración en directo",
+   "description": "Espectáculo escénico interdisciplinar.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "literatura",
+    "conciertos",
+    "cultura",
+    "museos"
+   ],
+   "starts_at": "2026-12-11T19:00:00+00:00",
+   "ends_at": "2026-12-11T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Casa-Museo León y Castillo",
+   "municipality": "Telde",
+   "lat": 27.994,
+   "lng": -15.418,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/la-ventana-espectaculo-escenico-interdisciplinar",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/la-ventana-espectaculo-escenico-interdisciplinar"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "radio-blue-sounds-sesion-de-escucha-ambient-20261211-las-palmas-de-gran-canaria",
+   "title": "Radio Blue Sounds: sesión de escucha ambient",
+   "description": "Sesión de escucha de ambient y downtempo.",
+   "category": "musica",
+   "subcategory": "electronica",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-11T19:00:00+00:00",
+   "ends_at": "2026-12-11T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Sala Faro",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 8,
+   "price_max": 8,
+   "url": "https://calendarioeventos.com/evento/musica-radio-blue-sounds",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/musica-radio-blue-sounds"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "noche-de-musica-en-el-parque-santa-catalina-20261211-las-palmas-de-gran-canaria",
+   "title": "Noche de música en el Parque Santa Catalina",
+   "description": "DJ Fano Sánchez y Miss Music Band (21:00) al aire libre.",
+   "category": "musica",
+   "subcategory": "electronica",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-11T19:00:00+00:00",
+   "ends_at": "2026-12-11T23:50:00+00:00",
+   "all_day": false,
+   "venue": "Parque Santa Catalina",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.141,
+   "lng": -15.4307,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.lpacultura.com/events/dj-fano-sanchez-grupo-miss-music-band",
+   "sources": [
+    {
+     "name": "LPA Cultura",
+     "url": "https://www.lpacultura.com/events/dj-fano-sanchez-grupo-miss-music-band"
+    },
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-miss-music-band"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "fiestas-de-santa-lucia-y-los-labradores-noche-de-musica-20261211-santa-lucia-de-tirajana",
+   "title": "Fiestas de Santa Lucía y Los Labradores: noche de música",
+   "description": "Música en directo y DJs.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-11T19:00:00+00:00",
+   "ends_at": "2026-12-11T22:30:00+00:00",
+   "all_day": false,
+   "venue": "Casco de Santa Lucía",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.9115,
+   "lng": -15.5406,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiestas-de-santa-lucia-y-los-labradores-11-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiestas-de-santa-lucia-y-los-labradores-11-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "inauguracion-de-la-xxviii-semana-de-las-flores-20261211-galdar",
+   "title": "Inauguración de la XXVIII Semana de las Flores",
+   "description": "Apertura de la semana de las flores en la Plaza de Santiago.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "exposiciones",
+    "campo"
+   ],
+   "starts_at": "2026-12-11T19:30:00+00:00",
+   "ends_at": "2026-12-11T21:00:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de Santiago (Gáldar)",
+   "municipality": "Gáldar",
+   "lat": 28.1449,
+   "lng": -15.6549,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/inauguracion-xxviii-semana-de-las-flores",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/inauguracion-xxviii-semana-de-las-flores"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "encendido-navideno-de-artenara-20261211-artenara",
+   "title": "Encendido navideño de Artenara",
+   "description": "Encendido de luces con baile del Grupo Enclave Musical.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "baile"
+   ],
+   "starts_at": "2026-12-11T19:30:00+00:00",
+   "ends_at": "2026-12-11T21:00:00+00:00",
+   "all_day": false,
+   "venue": "Artenara",
+   "municipality": "Artenara",
+   "lat": 28.0204,
+   "lng": -15.6467,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/encendido-de-la-iluminacion-navidena-de-artenara",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/encendido-de-la-iluminacion-navidena-de-artenara"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "concierto-de-los-centrales-20261211-galdar",
+   "title": "Concierto de Los Centrales",
+   "description": "En la Plaza de Los Faycanes.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-11T20:00:00+00:00",
+   "ends_at": "2026-12-11T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Gáldar",
+   "municipality": "Gáldar",
+   "lat": 28.145,
+   "lng": -15.6503,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-los-centrales",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-los-centrales"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "filarmonica-fantasia-francesa-20261211-las-palmas-de-gran-canaria",
+   "title": "Filarmónica: «Fantasía francesa»",
+   "description": "Orquesta Filarmónica de Gran Canaria, concierto de abono 9.",
+   "category": "musica",
+   "subcategory": "clasica",
+   "tags": [
+    "conciertos",
+    "cultura"
+   ],
+   "starts_at": "2026-12-11T20:00:00+00:00",
+   "ends_at": "2026-12-11T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Auditorio Alfredo Kraus",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1302,
+   "lng": -15.4467,
+   "price_min": 14,
+   "price_max": 14,
+   "url": "https://calendarioeventos.com/evento/concierto-fantasia-francesa",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-fantasia-francesa"
+    },
+    {
+     "name": "Auditorio Alfredo Kraus",
+     "url": "https://auditorioalfredokraus.es/evento/fantasia-francesa"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "baile-social-de-west-coast-swing-20261211-las-palmas-de-gran-canaria",
+   "title": "Baile social de West Coast Swing",
+   "description": "Baile social abierto.",
+   "category": "cultura",
+   "subcategory": "danza",
+   "tags": [
+    "baile"
+   ],
+   "starts_at": "2026-12-11T20:00:00+00:00",
+   "ends_at": "2026-12-11T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Canchas de Guanarteme",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/danza-social-west-coast-swing",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/danza-social-west-coast-swing"
+    }
+   ],
+   "conflicts": "La ficha indica las canchas de Guanarteme y la descripción habla de Las Canteras."
+  },
+  {
+   "id": "guia-en-navidad-concierto-de-ibaute-20261211-santa-maria-de-guia",
+   "title": "Guía en Navidad: concierto de Ibaute",
+   "description": "Concierto en la Plaza Grande.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "folclore",
+    "conciertos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-11T20:00:00+00:00",
+   "ends_at": "2026-12-11T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Santa María de Guía",
+   "municipality": "Santa María de Guía",
+   "lat": 28.1397,
+   "lng": -15.6327,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/santa-maria-de-guia-navidad-2026-11-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/santa-maria-de-guia-navidad-2026-11-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "teatro-edipo-en-ezeiza-uruguay-20261211-las-palmas-de-gran-canaria",
+   "title": "Teatro: «Edipo en Ezeiza» (Uruguay)",
+   "description": "Función de teatro uruguayo.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro"
+   ],
+   "starts_at": "2026-12-11T20:00:00+00:00",
+   "ends_at": "2026-12-11T21:30:00+00:00",
+   "all_day": false,
+   "venue": "El Aparte Espacio Creativo",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 12,
+   "price_max": 12,
+   "url": "https://calendarioeventos.com/evento/teatro-edipo-en-ezeiza-uruguay",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teatro-edipo-en-ezeiza-uruguay"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "teatro-sobremesa-20261211-santa-lucia-de-tirajana",
+   "title": "Teatro: «Sobremesa»",
+   "description": "Obra de teatro en Vecindario.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro"
+   ],
+   "starts_at": "2026-12-11T20:30:00+00:00",
+   "ends_at": "2026-12-11T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Víctor Jara",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.847,
+   "lng": -15.443,
+   "price_min": 19,
+   "price_max": 19,
+   "url": "https://calendarioeventos.com/evento/teatro-sobremesa",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teatro-sobremesa"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "concierto-mi-navidad-en-ti-20261211-ingenio",
+   "title": "Concierto «Mi Navidad en ti»",
+   "description": "Concierto navideño con artistas invitados.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-11T20:30:00+00:00",
+   "ends_at": "2026-12-11T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Federico García Lorca",
+   "municipality": "Ingenio",
+   "lat": 27.9206,
+   "lng": -15.4366,
+   "price_min": 20,
+   "price_max": 20,
+   "url": "https://calendarioeventos.com/evento/concierto-mi-navidad-en-ti",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-mi-navidad-en-ti"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "german-lopez-presenta-alma-20261211-teror",
+   "title": "Germán López presenta «Alma»",
+   "description": "Concierto del timplista Germán López.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "conciertos",
+    "folclore"
+   ],
+   "starts_at": "2026-12-11T20:30:00+00:00",
+   "ends_at": "2026-12-11T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Auditorio de Teror",
+   "municipality": "Teror",
+   "lat": 28.0602,
+   "lng": -15.5477,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/concierto-alma-german-lopez",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-alma-german-lopez"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "los-sabandenos-y-los-gofiones-concierto-de-navidad-20261211-telde",
+   "title": "Los Sabandeños y Los Gofiones: concierto de Navidad",
+   "description": "Dos grandes del folclore canario, gratis en San Juan.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "folclore",
+    "conciertos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-11T20:30:00+00:00",
+   "ends_at": "2026-12-11T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de San Juan (Telde)",
+   "municipality": "Telde",
+   "lat": 27.9935,
+   "lng": -15.417,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-de-navidad-de-los-sabandenos-y-los-gofiones",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-de-navidad-de-los-sabandenos-y-los-gofiones"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "klaus-wildcat-sweatin-rollin-20261211-las-palmas-de-gran-canaria",
+   "title": "Klaus Wildcat «Sweatin' & Rollin'»",
+   "description": "Rock and roll en directo.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-11T20:30:00+00:00",
+   "ends_at": "2026-12-11T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Imaginario Drinks & Music",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 7,
+   "price_max": 7,
+   "url": "https://calendarioeventos.com/evento/concierto-klaus-wildcat-sweatin-y-rollin",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-klaus-wildcat-sweatin-y-rollin"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "attih-soul-en-el-buenos-aires-jazz-cafe-20261211-las-palmas-de-gran-canaria",
+   "title": "Attih Soul en el Buenos Aires Jazz Café",
+   "description": "Soul con piano.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-11T21:00:00+00:00",
+   "ends_at": "2026-12-11T22:30:00+00:00",
+   "all_day": false,
+   "venue": "Buenos Aires Jazz Café (Vegueta)",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1012,
+   "lng": -15.4143,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/concierto-attih-soul",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-attih-soul"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "boleros-con-voz-de-tenor-20261211-las-palmas-de-gran-canaria",
+   "title": "Boleros con voz de tenor",
+   "description": "Noche de boleros.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "baile"
+   ],
+   "starts_at": "2026-12-11T21:00:00+00:00",
+   "ends_at": "2026-12-12T02:00:00+00:00",
+   "all_day": false,
+   "venue": "El Rincón del Bolero",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 12,
+   "price_max": 12,
+   "url": "https://calendarioeventos.com/evento/concierto-boleros-con-voz-de-tenor",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-boleros-con-voz-de-tenor"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "supernova-fest-20261211-las-palmas-de-gran-canaria",
+   "title": "Supernova Fest",
+   "description": "Tres bandas en directo.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-11T21:00:00+00:00",
+   "ends_at": "2026-12-11T23:30:00+00:00",
+   "all_day": false,
+   "venue": "Sala Canarias en Vivo",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 11,
+   "price_max": 11,
+   "url": "https://calendarioeventos.com/evento/concierto-supernova-fest",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-supernova-fest"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "final-de-la-liga-nacional-de-graffiti-20261212-aguimes",
+   "title": "Final de la Liga Nacional de Graffiti",
+   "description": "Grafiteros de todo el país pintando en directo (11–13 dic).",
+   "category": "cultura",
+   "subcategory": "pintura",
+   "tags": [
+    "exposiciones",
+    "cultura"
+   ],
+   "starts_at": "2026-12-12T08:00:00+00:00",
+   "ends_at": "2026-12-12T19:00:00+00:00",
+   "all_day": false,
+   "venue": "Cruce de Arinaga",
+   "municipality": "Agüimes",
+   "lat": 27.9054,
+   "lng": -15.4461,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/pintura-final-liga-nacional-de-graffiti-2026",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/pintura-final-liga-nacional-de-graffiti-2026"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "senderismo-artenara-juncalillo-fagajesto-20261212-artenara",
+   "title": "Senderismo: Artenara – Juncalillo – Fagajesto",
+   "description": "Ruta de 10 km, dificultad media (Teror Patea por GC).",
+   "category": "caminatas",
+   "subcategory": "ruta-libre",
+   "tags": [
+    "senderismo",
+    "campo"
+   ],
+   "starts_at": "2026-12-12T09:00:00+00:00",
+   "ends_at": "2026-12-12T13:00:00+00:00",
+   "all_day": false,
+   "venue": "Artenara",
+   "municipality": "Artenara",
+   "lat": 28.0204,
+   "lng": -15.6467,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/senderismo-teror-patea-por-gc-artenara-juncalillo-fagajesto",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/senderismo-teror-patea-por-gc-artenara-juncalillo-fagajesto"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "contramapas-acusa-seca-ruta-concierto-de-tamarae-20261212-artenara",
+   "title": "Contramapas Acusa Seca: ruta + concierto de Tamarae",
+   "description": "Ruta de 12 km y concierto en una casa cueva. 45 € con ruta, 10 € solo concierto. Plazas limitadas.",
+   "category": "caminatas",
+   "subcategory": "ruta-guiada",
+   "tags": [
+    "senderismo",
+    "campo",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T09:00:00+00:00",
+   "ends_at": "2026-12-12T16:00:00+00:00",
+   "all_day": false,
+   "venue": "Acusa Seca",
+   "municipality": "Artenara",
+   "lat": 28.0204,
+   "lng": -15.6467,
+   "price_min": 10,
+   "price_max": 45,
+   "url": "https://calendarioeventos.com/evento/senderismo-contramapas-acusa-seca-ruta-concierto-tamarae",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/senderismo-contramapas-acusa-seca-ruta-concierto-tamarae"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "senderismo-caminos-de-ana-lopez-20261212-vega-de-san-mateo",
+   "title": "Senderismo: Caminos de Ana López",
+   "description": "Ruta guiada por la cumbre.",
+   "category": "caminatas",
+   "subcategory": "ruta-guiada",
+   "tags": [
+    "senderismo",
+    "campo"
+   ],
+   "starts_at": "2026-12-12T09:00:00+00:00",
+   "ends_at": "2026-12-12T10:30:00+00:00",
+   "all_day": false,
+   "venue": "Llanos de Ana López",
+   "municipality": "Vega de San Mateo",
+   "lat": 28.0109,
+   "lng": -15.5328,
+   "price_min": 31,
+   "price_max": 31,
+   "url": "https://calendarioeventos.com/evento/senderismo-caminos-de-ana-lopez",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/senderismo-caminos-de-ana-lopez"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "feria-de-artesania-y-productos-de-la-tierra-20261212-santa-lucia-de-tirajana",
+   "title": "Feria de artesanía y productos de la tierra",
+   "description": "Junto a la parroquia de Santa Lucía.",
+   "category": "mercadillos",
+   "subcategory": "agricola",
+   "tags": [
+    "mercadillos",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-12T09:00:00+00:00",
+   "ends_at": "2026-12-12T14:00:00+00:00",
+   "all_day": false,
+   "venue": "Casco de Santa Lucía",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.9115,
+   "lng": -15.5406,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/feria-de-artesania-y-productos-de-la-tierra",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/feria-de-artesania-y-productos-de-la-tierra"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "fiestas-de-santa-lucia-y-los-labradores-feria-procesion-y-ve-20261212-santa-lucia-de-tirajana",
+   "title": "Fiestas de Santa Lucía y Los Labradores: feria, procesión y verbena",
+   "description": "Feria, procesión, concierto, verbena y fuegos artificiales.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "folclore"
+   ],
+   "starts_at": "2026-12-12T09:00:00+00:00",
+   "ends_at": "2026-12-13T01:45:00+00:00",
+   "all_day": false,
+   "venue": "Casco de Santa Lucía",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.9115,
+   "lng": -15.5406,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiestas-de-santa-lucia-y-los-labradores-12-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiestas-de-santa-lucia-y-los-labradores-12-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "visita-guiada-los-letreros-de-balos-20261212-santa-lucia-de-tirajana",
+   "title": "Visita guiada: Los Letreros de Balos",
+   "description": "5,5 km hasta uno de los grandes yacimientos de grabados de la isla. Plazas limitadas.",
+   "category": "caminatas",
+   "subcategory": "patrimonio",
+   "tags": [
+    "patrimonio",
+    "senderismo"
+   ],
+   "starts_at": "2026-12-12T10:00:00+00:00",
+   "ends_at": "2026-12-12T13:00:00+00:00",
+   "all_day": false,
+   "venue": "Balos",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.847,
+   "lng": -15.443,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/visita-guiada-recuperando-memorias-en-los-letreros-de-balos",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/visita-guiada-recuperando-memorias-en-los-letreros-de-balos"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "fico-xmas-market-20261212-las-palmas-de-gran-canaria",
+   "title": "FICO Xmas Market",
+   "description": "Artesanía local y regalos hechos a mano en La Isleta.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos"
+   ],
+   "starts_at": "2026-12-12T10:00:00+00:00",
+   "ends_at": "2026-12-12T20:00:00+00:00",
+   "all_day": false,
+   "venue": "La Isleta",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/market-fico-xmas-market",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/market-fico-xmas-market"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-de-navidad-en-sardina-del-sur-20261212-santa-lucia-de-tirajana",
+   "title": "Mercado de Navidad en Sardina del Sur",
+   "description": "Mercado navideño en la Plaza de San Nicolás de Bari.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-12T10:00:00+00:00",
+   "ends_at": "2026-12-12T23:00:00+00:00",
+   "all_day": false,
+   "venue": "Sardina del Sur",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.847,
+   "lng": -15.443,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/market-mercado-de-navidad-en-sardina-del-sur",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/market-mercado-de-navidad-en-sardina-del-sur"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "la-ventana-esteparia-experiencia-inmersiva-20261212-galdar",
+   "title": "«La ventana esteparia»: experiencia inmersiva",
+   "description": "Experiencia inmersiva en el parque arqueológico.",
+   "category": "cultura",
+   "subcategory": "danza",
+   "tags": [
+    "patrimonio",
+    "museos",
+    "cultura"
+   ],
+   "starts_at": "2026-12-12T10:00:00+00:00",
+   "ends_at": "2026-12-12T12:30:00+00:00",
+   "all_day": false,
+   "venue": "Cueva Pintada",
+   "municipality": "Gáldar",
+   "lat": 28.1446,
+   "lng": -15.6557,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/performance-la-ventana-esteparia-permitete-florecer",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/performance-la-ventana-esteparia-permitete-florecer"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "san-mateo-en-navidad-casa-de-papa-noel-y-teatro-20261212-vega-de-san-mateo",
+   "title": "San Mateo en Navidad: Casa de Papá Noel y teatro",
+   "description": "Casa de Papá Noel, ajedrez y teatro.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "infantil"
+   ],
+   "starts_at": "2026-12-12T10:00:00+00:00",
+   "ends_at": "2026-12-12T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Mercado de Vega de San Mateo",
+   "municipality": "Vega de San Mateo",
+   "lat": 28.011,
+   "lng": -15.533,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/navidad-san-mateo-2026-12-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/navidad-san-mateo-2026-12-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "pop-up-market-navideno-en-espai-art-studio-20261212-las-palmas-de-gran-canaria",
+   "title": "Pop-up Market navideño en Espai Art Studio",
+   "description": "Artistas y artesanos locales (también el domingo).",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "exposiciones"
+   ],
+   "starts_at": "2026-12-12T11:00:00+00:00",
+   "ends_at": "2026-12-12T21:00:00+00:00",
+   "all_day": false,
+   "venue": "Espai Art Studio",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/pop-up-market-navideno-en-espai-art-studio",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/pop-up-market-navideno-en-espai-art-studio"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "iii-encuentro-de-mujeres-por-la-reserva-de-la-biosfera-20261212-tejeda",
+   "title": "III Encuentro de Mujeres por la Reserva de la Biosfera",
+   "description": "Talleres y actividades en la cumbre.",
+   "category": "charlas",
+   "subcategory": "charla",
+   "tags": [
+    "campo",
+    "charlas",
+    "talleres"
+   ],
+   "starts_at": "2026-12-12T11:00:00+00:00",
+   "ends_at": "2026-12-12T17:30:00+00:00",
+   "all_day": false,
+   "venue": "Centro de Interpretación Degollada Becerra",
+   "municipality": "Tejeda",
+   "lat": 27.9951,
+   "lng": -15.6146,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/iii-encuentro-de-mujeres-por-la-reserva-de-la-biosfera-de-gran-canaria",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/iii-encuentro-de-mujeres-por-la-reserva-de-la-biosfera-de-gran-canaria"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mogan-en-navidad-villancicos-y-mercado-20261212-mogan",
+   "title": "Mogán en Navidad: villancicos y mercado",
+   "description": "Espectáculo, villancicos y mercado navideño en la Plaza Pérez Galdós.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "mercadillos"
+   ],
+   "starts_at": "2026-12-12T11:00:00+00:00",
+   "ends_at": "2026-12-12T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Mogán",
+   "municipality": "Mogán",
+   "lat": 27.817,
+   "lng": -15.763,
+   "price_min": 3,
+   "price_max": 3,
+   "url": "https://calendarioeventos.com/evento/mogan-navidad-2026-12-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/mogan-navidad-2026-12-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "arucas-en-navidad-cuentos-y-concierto-20261212-arucas",
+   "title": "Arucas en Navidad: cuentos y concierto",
+   "description": "Recogida de juguetes, cuentos y concierto.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T11:00:00+00:00",
+   "ends_at": "2026-12-12T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Casco de Arucas",
+   "municipality": "Arucas",
+   "lat": 28.1195,
+   "lng": -15.523,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/arucas-navidad-2026-12-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/arucas-navidad-2026-12-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "collage-y-poker-entre-vinedos-20261212-santa-brigida",
+   "title": "Collage y póker entre viñedos",
+   "description": "Taller de collage con vino y picoteo.",
+   "category": "charlas",
+   "subcategory": "taller",
+   "tags": [
+    "vinos",
+    "talleres"
+   ],
+   "starts_at": "2026-12-12T11:00:00+00:00",
+   "ends_at": "2026-12-12T13:00:00+00:00",
+   "all_day": false,
+   "venue": "Bodega Los Lirios (Monte Lentiscal)",
+   "municipality": "Santa Brígida",
+   "lat": 28.045,
+   "lng": -15.465,
+   "price_min": 35,
+   "price_max": 35,
+   "url": "https://calendarioeventos.com/evento/taller-collage-y-poker-con-maicaluiscollage-12-12",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/taller-collage-y-poker-con-maicaluiscollage-12-12"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "sesion-gastronomica-con-braulio-rodriguez-20261212-las-palmas-de-gran-canaria",
+   "title": "Sesión gastronómica con Braulio Rodríguez",
+   "description": "Para adultos, plazas limitadas.",
+   "category": "gastronomia",
+   "subcategory": "comida",
+   "tags": [
+    "gastronomia",
+    "talleres"
+   ],
+   "starts_at": "2026-12-12T11:30:00+00:00",
+   "ends_at": "2026-12-12T13:00:00+00:00",
+   "all_day": false,
+   "venue": "La Molina Shop Triana",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 45,
+   "price_max": 45,
+   "url": "https://calendarioeventos.com/evento/taller-sesion-gastronomica-con-braulio-rodriguez",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/taller-sesion-gastronomica-con-braulio-rodriguez"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "moya-en-navidad-concierto-y-feria-artesanal-20261212-moya",
+   "title": "Moya en Navidad: concierto y feria artesanal",
+   "description": "Concierto de Navidad y feria artesanal y comercial.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "mercadillos",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T12:00:00+00:00",
+   "ends_at": "2026-12-12T22:30:00+00:00",
+   "all_day": false,
+   "venue": "Moya",
+   "municipality": "Moya",
+   "lat": 28.1109,
+   "lng": -15.5833,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/villa-de-moya-navidad-2026-12-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/villa-de-moya-navidad-2026-12-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "tenteniguada-en-navidad-20261212-valsequillo",
+   "title": "Tenteniguada en Navidad",
+   "description": "Navidad para toda la familia en el pueblo.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "infantil",
+    "campo"
+   ],
+   "starts_at": "2026-12-12T12:00:00+00:00",
+   "ends_at": "2026-12-12T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Tenteniguada",
+   "municipality": "Valsequillo",
+   "lat": 27.9858,
+   "lng": -15.4979,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/infantil-tenteniguada-en-navidad",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/infantil-tenteniguada-en-navidad"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "sabados-de-navidad-y-villancicos-20261212-las-palmas-de-gran-canaria",
+   "title": "Sábados de Navidad y villancicos",
+   "description": "Títeres y villancicos a las 12:00 y a las 13:00.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "gastronomia",
+    "infantil"
+   ],
+   "starts_at": "2026-12-12T12:00:00+00:00",
+   "ends_at": "2026-12-12T14:30:00+00:00",
+   "all_day": false,
+   "venue": "Mercado del Puerto",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1406,
+   "lng": -15.4313,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/sabados-de-navidad-y-villancicos",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/sabados-de-navidad-y-villancicos"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "a-medias-con-padron-visita-guiada-con-las-protagonistas-20261212-galdar",
+   "title": "«A medias con Padrón»: visita guiada con las protagonistas",
+   "description": "Visita a la exposición sobre Padrón y las pioneras de la abstracción, con algunas de las participantes.",
+   "category": "cultura",
+   "subcategory": "museos",
+   "tags": [
+    "museos",
+    "exposiciones",
+    "cultura"
+   ],
+   "starts_at": "2026-12-12T12:00:00+00:00",
+   "ends_at": "2026-12-12T13:30:00+00:00",
+   "all_day": false,
+   "venue": "Casa-Museo Antonio Padrón",
+   "municipality": "Gáldar",
+   "lat": 28.145,
+   "lng": -15.6503,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/a-medias-con-padron-visita-guiada-con-las-protagonistas-mx94y53s",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/a-medias-con-padron-visita-guiada-con-las-protagonistas-mx94y53s"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "inauguracion-contemporanea-el-tiempo-habitado-20261212-santa-maria-de-guia",
+   "title": "Inauguración: «Contemporánea. El tiempo habitado»",
+   "description": "Cinco siglos de historia de Guía.",
+   "category": "cultura",
+   "subcategory": "pintura",
+   "tags": [
+    "exposiciones",
+    "patrimonio"
+   ],
+   "starts_at": "2026-12-12T12:00:00+00:00",
+   "ends_at": "2026-12-12T13:30:00+00:00",
+   "all_day": false,
+   "venue": "Casa de la Cultura de Guía",
+   "municipality": "Santa María de Guía",
+   "lat": 28.1397,
+   "lng": -15.6327,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/inauguracion-contemporanea-el-tiempo-habitado-cinco-siglos-de-guia-de-gran-canaria",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/inauguracion-contemporanea-el-tiempo-habitado-cinco-siglos-de-guia-de-gran-canaria"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "el-dorado-the-dj-experience-20261212-las-palmas-de-gran-canaria",
+   "title": "El Dorado: The DJ Experience",
+   "description": "Tarde-noche de música electrónica.",
+   "category": "musica",
+   "subcategory": "electronica",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T15:00:00+00:00",
+   "ends_at": "2026-12-12T23:00:00+00:00",
+   "all_day": false,
+   "venue": "La Dávora",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/fiesta-el-dorado-the-dj-experience",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiesta-el-dorado-the-dj-experience"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "selvatica-4-o-aniversario-20261212-arucas",
+   "title": "Selvática: 4.º aniversario",
+   "description": "DJs, performances y mercadillo junto al mar.",
+   "category": "musica",
+   "subcategory": "electronica",
+   "tags": [
+    "conciertos",
+    "playa"
+   ],
+   "starts_at": "2026-12-12T16:00:00+00:00",
+   "ends_at": "2026-12-13T01:00:00+00:00",
+   "all_day": false,
+   "venue": "Restaurante Surkos (El Puertillo)",
+   "municipality": "Arucas",
+   "lat": 28.138,
+   "lng": -15.526,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/fiesta-selvatica-aniversario-iv",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiesta-selvatica-aniversario-iv"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "kabuki-azabache-tokyo-nights-20261212-san-bartolome-de-tirajana",
+   "title": "Kabuki × Azabache: Tokyo Nights",
+   "description": "Noche japonesa con street food, música, cócteles y tatuajes.",
+   "category": "gastronomia",
+   "subcategory": "comida",
+   "tags": [
+    "gastronomia",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T16:00:00+00:00",
+   "ends_at": "2026-12-13T00:00:00+00:00",
+   "all_day": false,
+   "venue": "Lopesan Costa Meloneras",
+   "municipality": "San Bartolomé de Tirajana",
+   "lat": 27.76,
+   "lng": -15.57,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/fiesta-kabuki-azabache-tokyo-nights",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiesta-kabuki-azabache-tokyo-nights"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "telde-en-navidad-musica-en-lomo-magullo-20261212-telde",
+   "title": "Telde en Navidad: música en Lomo Magullo",
+   "description": "Música navideña en los barrios.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "folclore",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-12T17:00:00+00:00",
+   "ends_at": "2026-12-12T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Lomo Magullo",
+   "municipality": "Telde",
+   "lat": 27.9924,
+   "lng": -15.4192,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/telde-navidad-2026-12-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/telde-navidad-2026-12-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "concierto-arte-y-solidaridad-en-juncalillo-20261212-galdar",
+   "title": "Concierto «Arte y Solidaridad» en Juncalillo",
+   "description": "Concierto benéfico navideño en la cumbre.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "campo"
+   ],
+   "starts_at": "2026-12-12T17:30:00+00:00",
+   "ends_at": "2026-12-12T19:00:00+00:00",
+   "all_day": false,
+   "venue": "Juncalillo",
+   "municipality": "Gáldar",
+   "lat": 28.145,
+   "lng": -15.6503,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-arte-y-solidaridad",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-arte-y-solidaridad"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "teatro-familiar-memoria-de-pez-20261212-las-palmas-de-gran-canaria",
+   "title": "Teatro familiar: «Memoria de pez»",
+   "description": "Aventura teatral para toda la familia (también el domingo a las 12:00).",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro",
+    "infantil"
+   ],
+   "starts_at": "2026-12-12T18:00:00+00:00",
+   "ends_at": "2026-12-12T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Pérez Galdós",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1009,
+   "lng": -15.4146,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/teatro-memoria-de-pez",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teatro-memoria-de-pez"
+    },
+    {
+     "name": "Teatro Pérez Galdós",
+     "url": "https://teatroperezgaldos.es/evento/memoria-de-pez"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "taller-de-bachata-con-davinia-terriza-20261212-arucas",
+   "title": "Taller de bachata con Davinia Terriza",
+   "description": "Reserva en el 669 981 291.",
+   "category": "charlas",
+   "subcategory": "taller",
+   "tags": [
+    "baile",
+    "talleres"
+   ],
+   "starts_at": "2026-12-12T18:00:00+00:00",
+   "ends_at": "2026-12-12T19:00:00+00:00",
+   "all_day": false,
+   "venue": "La Escupidera",
+   "municipality": "Arucas",
+   "lat": 28.1196,
+   "lng": -15.5233,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/taller-de-bachata-con-davinia-terriza",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/taller-de-bachata-con-davinia-terriza"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "ballet-of-lights-la-bella-durmiente-20261212-las-palmas-de-gran-canaria",
+   "title": "Ballet of Lights: «La bella durmiente»",
+   "description": "Ballet con trajes luminosos. Pases a las 16:30 y 18:30; en cartel hasta el 16 de enero.",
+   "category": "cultura",
+   "subcategory": "danza",
+   "tags": [
+    "ballet",
+    "baile",
+    "infantil"
+   ],
+   "starts_at": "2026-12-12T18:30:00+00:00",
+   "ends_at": "2026-12-12T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Centro Cultural Cicca",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1037,
+   "lng": -15.4155,
+   "price_min": 32,
+   "price_max": 32,
+   "url": "https://calendarioeventos.com/evento/danza-ballet-of-lights-la-bella-durmiente",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/danza-ballet-of-lights-la-bella-durmiente"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "musical-familiar-en-busca-de-la-magia-20261212-galdar",
+   "title": "Musical familiar: «En busca de la magia»",
+   "description": "Musical fantástico (también el domingo).",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro",
+    "infantil"
+   ],
+   "starts_at": "2026-12-12T18:30:00+00:00",
+   "ends_at": "2026-12-12T20:00:00+00:00",
+   "all_day": false,
+   "venue": "Centro Cultural Guaires",
+   "municipality": "Gáldar",
+   "lat": 28.145,
+   "lng": -15.6503,
+   "price_min": 8,
+   "price_max": 8,
+   "url": "https://calendarioeventos.com/evento/teatro-en-busca-de-la-magia",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teatro-en-busca-de-la-magia"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "fiestas-de-agaete-berbique-y-free-vogue-20261212-agaete",
+   "title": "Fiestas de Agaete: Berbique y Free Vogue",
+   "description": "Fiestas de la Inmaculada Concepción.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "conciertos",
+    "folclore"
+   ],
+   "starts_at": "2026-12-12T18:45:00+00:00",
+   "ends_at": "2026-12-12T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Agaete",
+   "municipality": "Agaete",
+   "lat": 28.1003,
+   "lng": -15.6986,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiestas-inmaculada-concepcion-de-agaete-12-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiestas-inmaculada-concepcion-de-agaete-12-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "bahia-laser-vol-2-20261212-las-palmas-de-gran-canaria",
+   "title": "Bahía Láser vol. 2",
+   "description": "Club con Jimmy The Biscuit y Aquiles Orquídea.",
+   "category": "musica",
+   "subcategory": "electronica",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T19:00:00+00:00",
+   "ends_at": "2026-12-13T00:00:00+00:00",
+   "all_day": false,
+   "venue": "Sala Faro",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/fiesta-bahia-laser-vol-2-ft-jimmy-the-biscuit-y-aquiles-orquidea",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiesta-bahia-laser-vol-2-ft-jimmy-the-biscuit-y-aquiles-orquidea"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "narracion-oral-la-muerte-muerta-de-amor-20261212-las-palmas-de-gran-canaria",
+   "title": "Narración oral: «La muerte muerta de amor»",
+   "description": "Cuentos para adultos.",
+   "category": "cultura",
+   "subcategory": "literatura",
+   "tags": [
+    "literatura",
+    "teatro"
+   ],
+   "starts_at": "2026-12-12T19:00:00+00:00",
+   "ends_at": "2026-12-12T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Capilla Anglicana (Holy Trinity Church)",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/narracion-la-muerte-muerta-de-amor",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/narracion-la-muerte-muerta-de-amor"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "musica-en-el-corazon-de-vegueta-20261212-las-palmas-de-gran-canaria",
+   "title": "Música en el corazón de Vegueta",
+   "description": "Conciertos en los patios de Vegueta (Fundación Mapfre, Patio de los Naranjos, Casas Consistoriales, Colegio de Abogados y Casa de Colón), con pases de 30 minutos.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "patrimonio",
+    "cultura"
+   ],
+   "starts_at": "2026-12-12T19:00:00+00:00",
+   "ends_at": "2026-12-12T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de Santa Ana, Vegueta",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1011,
+   "lng": -15.4139,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.lpacultura.com/events/2396-musica-en-el-corazon-de-vegueta",
+   "sources": [
+    {
+     "name": "LPA Cultura",
+     "url": "https://www.lpacultura.com/events/2396-musica-en-el-corazon-de-vegueta"
+    },
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/musica-en-el-corazon-de-vegueta"
+    }
+   ],
+   "conflicts": "LPA Cultura lo sitúa el sábado 12 y calendarioeventos el viernes 11."
+  },
+  {
+   "id": "tardeo-navideno-con-guanches-20261212-san-bartolome-de-tirajana",
+   "title": "Tardeo navideño con Guanches",
+   "description": "Tarde de house en Maspalomas.",
+   "category": "musica",
+   "subcategory": "electronica",
+   "tags": [
+    "conciertos",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-12T19:00:00+00:00",
+   "ends_at": "2026-12-12T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Nomad Gastro Market",
+   "municipality": "San Bartolomé de Tirajana",
+   "lat": 27.76,
+   "lng": -15.57,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/tardeo-navideno-con-guanches",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/tardeo-navideno-con-guanches"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "santa-brigida-en-navidad-noche-de-velas-y-villancicos-20261212-santa-brigida",
+   "title": "Santa Brígida en Navidad: noche de velas y villancicos",
+   "description": "Noche a la luz de las velas con conciertos y villancicos.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "conciertos",
+    "folclore"
+   ],
+   "starts_at": "2026-12-12T19:15:00+00:00",
+   "ends_at": "2026-12-12T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Calle Real de Santa Brígida",
+   "municipality": "Santa Brígida",
+   "lat": 28.032,
+   "lng": -15.504,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/villa-de-santa-brigida-navidad-2026-12-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/villa-de-santa-brigida-navidad-2026-12-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "dj-ruyman-melian-y-los-600-en-el-parque-santa-catalina-20261212-las-palmas-de-gran-canaria",
+   "title": "DJ Ruymán Melián y Los 600 en el Parque Santa Catalina",
+   "description": "Música al aire libre.",
+   "category": "musica",
+   "subcategory": "electronica",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T19:30:00+00:00",
+   "ends_at": "2026-12-12T23:30:00+00:00",
+   "all_day": false,
+   "venue": "Parque Santa Catalina",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.141,
+   "lng": -15.4307,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.lpacultura.com/events/dj-ruyman-melian-los-600",
+   "sources": [
+    {
+     "name": "LPA Cultura",
+     "url": "https://www.lpacultura.com/events/dj-ruyman-melian-los-600"
+    },
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/musica-dj-ruyman-melian"
+    }
+   ],
+   "conflicts": "LPA Cultura lo sitúa el sábado 12 y calendarioeventos el viernes 11."
+  },
+  {
+   "id": "homenaje-a-paco-de-lucia-con-reynier-marino-20261212-las-palmas-de-gran-canaria",
+   "title": "Homenaje a Paco de Lucía con Reynier Mariño",
+   "description": "Flamenco, ritmos cubanos y jazz.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T19:30:00+00:00",
+   "ends_at": "2026-12-12T21:00:00+00:00",
+   "all_day": false,
+   "venue": "CANES del Círculo",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 8,
+   "price_max": 8,
+   "url": "https://calendarioeventos.com/evento/concierto-homenaje-a-paco-de-lucia-con-reynier-marino",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-homenaje-a-paco-de-lucia-con-reynier-marino"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "aguimes-en-cinco-cuerdas-20261212-aguimes",
+   "title": "«Agüimes en cinco cuerdas»",
+   "description": "Tres intérpretes de cuerda en concierto.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "folclore",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T19:30:00+00:00",
+   "ends_at": "2026-12-12T21:00:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Auditorio de Agüimes",
+   "municipality": "Agüimes",
+   "lat": 27.9054,
+   "lng": -15.4461,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/concierto-aguimes-en-cinco-cuerdas",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-aguimes-en-cinco-cuerdas"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "teatro-posesa-misma-20261212-las-palmas-de-gran-canaria",
+   "title": "Teatro: «Posesa misma»",
+   "description": "Obra de la compañía Piedra Pómez.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro"
+   ],
+   "starts_at": "2026-12-12T19:30:00+00:00",
+   "ends_at": "2026-12-12T20:45:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Cuyás",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1077,
+   "lng": -15.4186,
+   "price_min": 13,
+   "price_max": 13,
+   "url": "https://calendarioeventos.com/evento/teatro-posesa-misma",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teatro-posesa-misma"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "the-new-orleans-gospel-choir-20261212-las-palmas-de-gran-canaria",
+   "title": "The New Orleans Gospel Choir",
+   "description": "«Streets of New Orleans», dentro del Gospel Canarias Fest.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T20:00:00+00:00",
+   "ends_at": "2026-12-12T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Auditorio Alfredo Kraus",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1302,
+   "lng": -15.4467,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/concierto-the-new-orleans-gospel-choir-streets-of-new-orleans",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-the-new-orleans-gospel-choir-streets-of-new-orleans"
+    },
+    {
+     "name": "Auditorio Alfredo Kraus",
+     "url": "https://auditorioalfredokraus.es/evento/the-new-orleans-gospel-choir-streets-of-new-orleans"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "parranda-los-paperos-en-voz-de-mujer-20261212-valleseco",
+   "title": "Parranda Los Paperos: «En voz de mujer»",
+   "description": "Concierto de Navidad con voces invitadas.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "folclore",
+    "conciertos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-12T20:00:00+00:00",
+   "ends_at": "2026-12-12T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Auditorio de Valleseco",
+   "municipality": "Valleseco",
+   "lat": 28.0444,
+   "lng": -15.5739,
+   "price_min": 5,
+   "price_max": 5,
+   "url": "https://calendarioeventos.com/evento/concierto-de-navidad-de-la-parranda-los-paperos-en-voz-de-mujer",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-de-navidad-de-la-parranda-los-paperos-en-voz-de-mujer"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "danza-liberte-el-despertar-del-ser-20261212-las-palmas-de-gran-canaria",
+   "title": "Danza: «Liberté, el despertar del ser»",
+   "description": "Flamenco contemporáneo.",
+   "category": "cultura",
+   "subcategory": "danza",
+   "tags": [
+    "baile",
+    "cultura"
+   ],
+   "starts_at": "2026-12-12T20:00:00+00:00",
+   "ends_at": "2026-12-12T21:35:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Guiniguada",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1019,
+   "lng": -15.4153,
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://calendarioeventos.com/evento/danza-liberte-el-despertar-del-ser",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/danza-liberte-el-despertar-del-ser"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "magical-christmas-a-la-luz-de-las-velas-20261212-galdar",
+   "title": "«Magical Christmas» a la luz de las velas",
+   "description": "Espectáculo musical con velas.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-12T20:00:00+00:00",
+   "ends_at": "2026-12-12T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Consistorial de Gáldar",
+   "municipality": "Gáldar",
+   "lat": 28.145,
+   "lng": -15.6503,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/teatro-magical-christmas",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teatro-magical-christmas"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "musical-champagne-girls-20261212-san-bartolome-de-tirajana",
+   "title": "Musical «Champagne Girls»",
+   "description": "Show musical navideño.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T20:00:00+00:00",
+   "ends_at": "2026-12-12T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Centro Cultural Carmelo Pérez Rodríguez",
+   "municipality": "San Bartolomé de Tirajana",
+   "lat": 27.76,
+   "lng": -15.57,
+   "price_min": 7,
+   "price_max": 7,
+   "url": "https://calendarioeventos.com/evento/musical-champagne-girls",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/musical-champagne-girls"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "humor-tremenda-de-petite-lorena-20261212-santa-lucia-de-tirajana",
+   "title": "Humor: «Tremenda» de Petite Lorena",
+   "description": "Humor para mayores de 18 (pases a las 18:00 y 20:30).",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro"
+   ],
+   "starts_at": "2026-12-12T20:30:00+00:00",
+   "ends_at": "2026-12-12T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Víctor Jara",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.847,
+   "lng": -15.443,
+   "price_min": 22,
+   "price_max": 22,
+   "url": "https://calendarioeventos.com/evento/humor-tremenda-de-petite-lorena",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/humor-tremenda-de-petite-lorena"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "vs-radio-vocal-siete-20261212-telde",
+   "title": "VS Radio: Vocal Siete",
+   "description": "Música a capela y humor.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "teatro"
+   ],
+   "starts_at": "2026-12-12T20:30:00+00:00",
+   "ends_at": "2026-12-12T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Municipal Juan Ramón Jiménez",
+   "municipality": "Telde",
+   "lat": 27.9924,
+   "lng": -15.4192,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/concierto-vs-radio-vocal-siete",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-vs-radio-vocal-siete"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "funcion-de-invierno-viii-estampas-20261212-las-palmas-de-gran-canaria",
+   "title": "Función de invierno VIII: «Estampas»",
+   "description": "Música y palabra (Memvus Arte).",
+   "category": "musica",
+   "subcategory": "clasica",
+   "tags": [
+    "conciertos",
+    "literatura"
+   ],
+   "starts_at": "2026-12-12T20:30:00+00:00",
+   "ends_at": "2026-12-12T21:40:00+00:00",
+   "all_day": false,
+   "venue": "Auditorio Alfredo Kraus",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1302,
+   "lng": -15.4467,
+   "price_min": 16,
+   "price_max": 16,
+   "url": "https://calendarioeventos.com/evento/concierto-funcion-de-invierno-viii-estampas",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-funcion-de-invierno-viii-estampas"
+    },
+    {
+     "name": "Auditorio Alfredo Kraus",
+     "url": "https://auditorioalfredokraus.es/evento/funcion-de-invierno-viii-estampas"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "sonidos-de-medio-mundo-con-miguel-afonso-20261212-las-palmas-de-gran-canaria",
+   "title": "«Sonidos de medio mundo» con Miguel Afonso",
+   "description": "Concierto gratuito.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T20:30:00+00:00",
+   "ends_at": "2026-12-12T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Parque Doramas",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.117,
+   "lng": -15.43,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.lpacultura.com/events/sonidos-de-medio-mundo",
+   "sources": [
+    {
+     "name": "LPA Cultura",
+     "url": "https://www.lpacultura.com/events/sonidos-de-medio-mundo"
+    },
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-sonidos-de-medio-mundo"
+    }
+   ],
+   "conflicts": "calendarioeventos indica el Parque Doramas y LPA Cultura el Auditorio José Antonio Ramos."
+  },
+  {
+   "id": "belen-viviente-de-san-lorenzo-20261212-las-palmas-de-gran-canaria",
+   "title": "Belén viviente de San Lorenzo",
+   "description": "Belén viviente por las calles del pueblo.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "patrimonio",
+    "teatro"
+   ],
+   "starts_at": "2026-12-12T20:30:00+00:00",
+   "ends_at": "2026-12-12T22:00:00+00:00",
+   "all_day": false,
+   "venue": "San Lorenzo",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.08,
+   "lng": -15.47,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiestas-belen-viviente-san-lorenzo-2026",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiestas-belen-viviente-san-lorenzo-2026"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "jam-session-3-o-aniversario-del-buenos-aires-jazz-cafe-20261212-las-palmas-de-gran-canaria",
+   "title": "Jam session: 3.º aniversario del Buenos Aires Jazz Café",
+   "description": "Jam con artistas invitados.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T21:00:00+00:00",
+   "ends_at": "2026-12-12T22:30:00+00:00",
+   "all_day": false,
+   "venue": "Buenos Aires Jazz Café (Vegueta)",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1012,
+   "lng": -15.4143,
+   "price_min": 8,
+   "price_max": 8,
+   "url": "https://calendarioeventos.com/evento/jam-session-3-aniversario-baires",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/jam-session-3-aniversario-baires"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "navidad-con-rumba-20261212-las-palmas-de-gran-canaria",
+   "title": "Navidad con rumba",
+   "description": "Rumba en directo, mayores de 18.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "baile"
+   ],
+   "starts_at": "2026-12-12T21:00:00+00:00",
+   "ends_at": "2026-12-13T02:00:00+00:00",
+   "all_day": false,
+   "venue": "El Rincón del Bolero",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/concierto-navidad-con-rumba",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-navidad-con-rumba"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "kings-of-mojo-ii-20261212-las-palmas-de-gran-canaria",
+   "title": "Kings of Mojo II",
+   "description": "Cuatro bandas en directo.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T21:00:00+00:00",
+   "ends_at": "2026-12-13T01:15:00+00:00",
+   "all_day": false,
+   "venue": "Sala Canarias en Vivo",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 16,
+   "price_max": 16,
+   "url": "https://calendarioeventos.com/evento/concierto-kings-of-mojo-ii",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-kings-of-mojo-ii"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "rancho-de-animas-en-el-rincon-de-tenteniguada-20261212-valsequillo",
+   "title": "Rancho de Ánimas en el Rincón de Tenteniguada",
+   "description": "Una de las tradiciones navideñas más antiguas de la isla.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "folclore",
+    "patrimonio",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-12T21:00:00+00:00",
+   "ends_at": "2026-12-12T22:30:00+00:00",
+   "all_day": false,
+   "venue": "Tenteniguada",
+   "municipality": "Valsequillo",
+   "lat": 27.9858,
+   "lng": -15.4979,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/rancho-de-animas-en-el-rincon-de-tenteniguada",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/rancho-de-animas-en-el-rincon-de-tenteniguada"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "magia-en-navidad-20261212-valsequillo",
+   "title": "Magia en Navidad",
+   "description": "Magia y mentalismo.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro",
+    "infantil"
+   ],
+   "starts_at": "2026-12-12T21:00:00+00:00",
+   "ends_at": "2026-12-12T22:30:00+00:00",
+   "all_day": false,
+   "venue": "Valsequillo",
+   "municipality": "Valsequillo",
+   "lat": 27.986,
+   "lng": -15.498,
+   "price_min": 3,
+   "price_max": 3,
+   "url": "https://calendarioeventos.com/evento/magia-magia-en-navidad",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/magia-magia-en-navidad"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "atrapados-en-los-80s-the-vault-20261212-san-bartolome-de-tirajana",
+   "title": "Atrapados en los 80s: The Vault",
+   "description": "Espectáculo musical ochentero.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T21:30:00+00:00",
+   "ends_at": "2026-12-12T23:00:00+00:00",
+   "all_day": false,
+   "venue": "Garbo's The Theatre",
+   "municipality": "San Bartolomé de Tirajana",
+   "lat": 27.76,
+   "lng": -15.57,
+   "price_min": 15,
+   "price_max": 15,
+   "url": "https://calendarioeventos.com/evento/concierto-atrapados-en-los-80s-the-vault",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-atrapados-en-los-80s-the-vault"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "humor-sola-en-casa-con-exhuberancia-carey-20261212-las-palmas-de-gran-canaria",
+   "title": "Humor: «Sola en casa» con Exhuberancia Carey",
+   "description": "Show de humor navideño.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro"
+   ],
+   "starts_at": "2026-12-12T22:00:00+00:00",
+   "ends_at": "2026-12-12T23:30:00+00:00",
+   "all_day": false,
+   "venue": "Velvet 79",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 8,
+   "price_max": 8,
+   "url": "https://calendarioeventos.com/evento/humor-sola-en-casa-exhuberancia-carey",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/humor-sola-en-casa-exhuberancia-carey"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "aniversario-bd3-20261212-las-palmas-de-gran-canaria",
+   "title": "Aniversario BD3",
+   "description": "Fiesta con DJs invitados.",
+   "category": "musica",
+   "subcategory": "electronica",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-12T23:00:00+00:00",
+   "ends_at": "2026-12-13T04:00:00+00:00",
+   "all_day": false,
+   "venue": "Discoteca La Biblioteca (Vegueta)",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/fiesta-aniversario-bd3",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiesta-aniversario-bd3"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "fiestas-de-santa-lucia-dia-grande-20261213-santa-lucia-de-tirajana",
+   "title": "Fiestas de Santa Lucía: día grande",
+   "description": "Diana floreada, feria de ganado, procesión y mariachi.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "folclore",
+    "campo"
+   ],
+   "starts_at": "2026-12-13T07:00:00+00:00",
+   "ends_at": "2026-12-13T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Casco de Santa Lucía",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.9115,
+   "lng": -15.5406,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiestas-de-santa-lucia-y-los-labradores-13-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiestas-de-santa-lucia-y-los-labradores-13-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "playa-del-hombre-dia-de-santa-lucia-20261213-telde",
+   "title": "Playa del Hombre: día de Santa Lucía",
+   "description": "Diana floreada y fiesta en el barrio.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "playa"
+   ],
+   "starts_at": "2026-12-13T08:30:00+00:00",
+   "ends_at": "2026-12-13T18:00:00+00:00",
+   "all_day": false,
+   "venue": "Playa del Hombre",
+   "municipality": "Telde",
+   "lat": 27.974,
+   "lng": -15.383,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiestas-populares-playa-del-hombre-dia-de-santa-lucia",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiestas-populares-playa-del-hombre-dia-de-santa-lucia"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-agricola-de-galdar-20261213-galdar",
+   "title": "Mercado agrícola de Gáldar",
+   "description": "Mercado agrícola en la Plaza de Santiago.",
+   "category": "mercadillos",
+   "subcategory": "agricola",
+   "tags": [
+    "mercadillos",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-13T09:00:00+00:00",
+   "ends_at": "2026-12-13T13:30:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de Santiago (Gáldar)",
+   "municipality": "Gáldar",
+   "lat": 28.1449,
+   "lng": -15.6549,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/mercado-agricola-de-galdar",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/mercado-agricola-de-galdar"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "feria-de-la-naranja-de-telde-20261213-telde",
+   "title": "Feria de la Naranja de Telde",
+   "description": "Escaparate del campo teldense.",
+   "category": "mercadillos",
+   "subcategory": "agricola",
+   "tags": [
+    "mercadillos",
+    "gastronomia",
+    "campo"
+   ],
+   "starts_at": "2026-12-13T09:00:00+00:00",
+   "ends_at": "2026-12-13T15:00:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de San Gregorio",
+   "municipality": "Telde",
+   "lat": 27.999,
+   "lng": -15.4179,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/feria-de-la-naranja-de-telde",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/feria-de-la-naranja-de-telde"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "senderismo-y-almuerzo-navideno-trekking-7-20261213-arucas",
+   "title": "Senderismo y almuerzo navideño (Trekking 7)",
+   "description": "Ruta circular de 9,1 km y almuerzo de Navidad.",
+   "category": "caminatas",
+   "subcategory": "ruta-guiada",
+   "tags": [
+    "senderismo",
+    "campo",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-13T09:00:00+00:00",
+   "ends_at": "2026-12-13T16:00:00+00:00",
+   "all_day": false,
+   "venue": "Lomo Jurgón",
+   "municipality": "Arucas",
+   "lat": 28.1196,
+   "lng": -15.5233,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/senderismo-y-almuerzo-navideno-con-trekking-7",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/senderismo-y-almuerzo-navideno-con-trekking-7"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "ruta-circular-por-la-caldera-de-los-marteles-20261213-valsequillo",
+   "title": "Ruta circular por la Caldera de los Marteles",
+   "description": "Paisaje, naturaleza e historia geológica.",
+   "category": "caminatas",
+   "subcategory": "ruta-guiada",
+   "tags": [
+    "senderismo",
+    "campo"
+   ],
+   "starts_at": "2026-12-13T09:00:00+00:00",
+   "ends_at": "2026-12-13T13:00:00+00:00",
+   "all_day": false,
+   "venue": "Caldera de los Marteles",
+   "municipality": "Valsequillo",
+   "lat": 27.958,
+   "lng": -15.539,
+   "price_min": 18,
+   "price_max": 18,
+   "url": "https://calendarioeventos.com/evento/ruta-circular-por-los-entornos-de-la-caldera-de-los-marteles-mxccs399",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/ruta-circular-por-los-entornos-de-la-caldera-de-los-marteles-mxccs399"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "friends-market-navideno-20261213-las-palmas-de-gran-canaria",
+   "title": "Friends Market navideño",
+   "description": "Marcas locales.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos"
+   ],
+   "starts_at": "2026-12-13T10:00:00+00:00",
+   "ends_at": "2026-12-13T20:00:00+00:00",
+   "all_day": false,
+   "venue": "Hotel NH Imperial",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/market-friends-market",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/market-friends-market"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-de-navidad-en-sardina-del-sur-20261213-santa-lucia-de-tirajana",
+   "title": "Mercado de Navidad en Sardina del Sur",
+   "description": "Último día.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-13T10:00:00+00:00",
+   "ends_at": "2026-12-13T15:00:00+00:00",
+   "all_day": false,
+   "venue": "Sardina del Sur",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.847,
+   "lng": -15.443,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/market-mercado-de-navidad-en-sardina-del-sur",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/market-mercado-de-navidad-en-sardina-del-sur"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "moya-en-navidad-feria-y-musica-20261213-moya",
+   "title": "Moya en Navidad: feria y música",
+   "description": "Feria, música y espectáculo familiar.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "mercadillos"
+   ],
+   "starts_at": "2026-12-13T10:00:00+00:00",
+   "ends_at": "2026-12-13T19:00:00+00:00",
+   "all_day": false,
+   "venue": "Moya",
+   "municipality": "Moya",
+   "lat": 28.1109,
+   "lng": -15.5833,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/villa-de-moya-navidad-2026-13-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/villa-de-moya-navidad-2026-13-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "pop-up-market-navideno-en-espai-art-studio-20261213-las-palmas-de-gran-canaria",
+   "title": "Pop-up Market navideño en Espai Art Studio",
+   "description": "Artistas y artesanos locales.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "exposiciones"
+   ],
+   "starts_at": "2026-12-13T11:00:00+00:00",
+   "ends_at": "2026-12-13T19:00:00+00:00",
+   "all_day": false,
+   "venue": "Espai Art Studio",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/pop-up-market-navideno-en-espai-art-studio",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/pop-up-market-navideno-en-espai-art-studio"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "alma-bienestar-musica-yoga-y-mercadillo-artesanal-20261213-arucas",
+   "title": "Alma & Bienestar: música, yoga y mercadillo artesanal",
+   "description": "Música, yoga, sonido y mercadito de mujeres creadoras.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-13T11:00:00+00:00",
+   "ends_at": "2026-12-13T17:00:00+00:00",
+   "all_day": false,
+   "venue": "La Escupidera",
+   "municipality": "Arucas",
+   "lat": 28.1196,
+   "lng": -15.5233,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/encuentro-alma-y-bienestar",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/encuentro-alma-y-bienestar"
+    },
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/mercadillo-artesanal-en-la-escupidera"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "limpieza-de-playa-en-las-canteras-20261213-las-palmas-de-gran-canaria",
+   "title": "Limpieza de playa en Las Canteras",
+   "description": "Voluntariado abierto en La Cícer.",
+   "category": "airelibre",
+   "subcategory": "playa",
+   "tags": [
+    "playa"
+   ],
+   "starts_at": "2026-12-13T11:00:00+00:00",
+   "ends_at": "2026-12-13T12:00:00+00:00",
+   "all_day": false,
+   "venue": "La Cícer (Las Canteras)",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.13,
+   "lng": -15.448,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/beach-clean-up-with-gc-surfmap-and-luwak-restaurante-at-lpa-surf-city",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/beach-clean-up-with-gc-surfmap-and-luwak-restaurante-at-lpa-surf-city"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "guia-en-navidad-concierto-de-la-banda-municipal-20261213-santa-maria-de-guia",
+   "title": "Guía en Navidad: concierto de la Banda Municipal",
+   "description": "Talleres infantiles y concierto de Navidad.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-13T11:30:00+00:00",
+   "ends_at": "2026-12-13T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Santa María de Guía",
+   "municipality": "Santa María de Guía",
+   "lat": 28.1397,
+   "lng": -15.6327,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/santa-maria-de-guia-navidad-2026-13-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/santa-maria-de-guia-navidad-2026-13-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "carrera-de-caballos-copa-hipica-san-vicente-20261213-valleseco",
+   "title": "Carrera de caballos: Copa Hípica San Vicente",
+   "description": "Carrera abierta al público en la Laguna de Valleseco.",
+   "category": "deportes",
+   "subcategory": "otros",
+   "tags": [
+    "deportes",
+    "campo"
+   ],
+   "starts_at": "2026-12-13T11:30:00+00:00",
+   "ends_at": "2026-12-13T13:00:00+00:00",
+   "all_day": false,
+   "venue": "Área Recreativa de la Laguna de Valleseco",
+   "municipality": "Valleseco",
+   "lat": 28.0444,
+   "lng": -15.5739,
+   "price_min": 4,
+   "price_max": 4,
+   "url": "https://calendarioeventos.com/evento/deporte-copa-hipica-san-vicente-26-27-carrera-de-caballo",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/deporte-copa-hipica-san-vicente-26-27-carrera-de-caballo"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "market-arte-y-vino-entre-vinedos-20261213-santa-brigida",
+   "title": "Market «Arte y Vino» entre viñedos",
+   "description": "Marcas locales, exposición y tatuajes flash entre viñedos.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "vinos",
+    "mercadillos",
+    "exposiciones"
+   ],
+   "starts_at": "2026-12-13T12:00:00+00:00",
+   "ends_at": "2026-12-13T20:00:00+00:00",
+   "all_day": false,
+   "venue": "Bodega Los Lirios (Monte Lentiscal)",
+   "municipality": "Santa Brígida",
+   "lat": 28.045,
+   "lng": -15.465,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/market-arte-y-vino",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/market-arte-y-vino"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "tributo-a-mecano-y-dj-en-el-parque-santa-catalina-20261213-las-palmas-de-gran-canaria",
+   "title": "Tributo a Mecano y DJ en el Parque Santa Catalina",
+   "description": "DJ Isma Henríquez y Barco a Venus, tributo a Mecano.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-13T12:00:00+00:00",
+   "ends_at": "2026-12-13T18:00:00+00:00",
+   "all_day": false,
+   "venue": "Parque Santa Catalina",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.141,
+   "lng": -15.4307,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://www.lpacultura.com/events/dj-isma-heriquez-barco-a-venus-tributo-a-mecano",
+   "sources": [
+    {
+     "name": "LPA Cultura",
+     "url": "https://www.lpacultura.com/events/dj-isma-heriquez-barco-a-venus-tributo-a-mecano"
+    },
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-barco-a-venus-tributo-a-mecano"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "final-de-la-liga-nacional-de-graffiti-20261213-aguimes",
+   "title": "Final de la Liga Nacional de Graffiti",
+   "description": "Jornada final.",
+   "category": "cultura",
+   "subcategory": "pintura",
+   "tags": [
+    "exposiciones",
+    "cultura"
+   ],
+   "starts_at": "2026-12-13T12:00:00+00:00",
+   "ends_at": "2026-12-13T13:30:00+00:00",
+   "all_day": false,
+   "venue": "Cruce de Arinaga",
+   "municipality": "Agüimes",
+   "lat": 27.9054,
+   "lng": -15.4461,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/pintura-final-liga-nacional-de-graffiti-2026",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/pintura-final-liga-nacional-de-graffiti-2026"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "picnic-navideno-de-traje-en-el-confital-20261213-las-palmas-de-gran-canaria",
+   "title": "Picnic navideño «de traje» en El Confital",
+   "description": "Picnic de Navidad junto al mar.",
+   "category": "airelibre",
+   "subcategory": "playa",
+   "tags": [
+    "playa",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-13T12:00:00+00:00",
+   "ends_at": "2026-12-13T17:00:00+00:00",
+   "all_day": false,
+   "venue": "Playa del Confital",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.159,
+   "lng": -15.438,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiesta-picnic-navideno-de-traje",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiesta-picnic-navideno-de-traje"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "teatro-familiar-memoria-de-pez-20261213-las-palmas-de-gran-canaria",
+   "title": "Teatro familiar: «Memoria de pez»",
+   "description": "Aventura teatral para toda la familia.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro",
+    "infantil"
+   ],
+   "starts_at": "2026-12-13T12:00:00+00:00",
+   "ends_at": "2026-12-13T13:30:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Pérez Galdós",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1009,
+   "lng": -15.4146,
+   "price_min": 10,
+   "price_max": 10,
+   "url": "https://calendarioeventos.com/evento/teatro-memoria-de-pez",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teatro-memoria-de-pez"
+    },
+    {
+     "name": "Teatro Pérez Galdós",
+     "url": "https://teatroperezgaldos.es/evento/memoria-de-pez"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "fantasia-canaria-musica-de-jose-buceta-20261213-ingenio",
+   "title": "«Fantasía canaria»: música de José Buceta",
+   "description": "Concierto de la Sociedad Musical Villa de Ingenio.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "conciertos",
+    "folclore"
+   ],
+   "starts_at": "2026-12-13T12:00:00+00:00",
+   "ends_at": "2026-12-13T13:30:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Federico García Lorca",
+   "municipality": "Ingenio",
+   "lat": 27.9206,
+   "lng": -15.4366,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-de-la-smvi-fantasia-canaria",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-de-la-smvi-fantasia-canaria"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "arucas-en-navidad-concierto-y-rondas-20261213-arucas",
+   "title": "Arucas en Navidad: concierto y rondas",
+   "description": "Concierto y rondas navideñas.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "folclore"
+   ],
+   "starts_at": "2026-12-13T12:30:00+00:00",
+   "ends_at": "2026-12-13T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Casco de Arucas",
+   "municipality": "Arucas",
+   "lat": 28.1195,
+   "lng": -15.523,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/arucas-navidad-2026-13-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/arucas-navidad-2026-13-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "domingos-de-musica-en-el-mercado-del-puerto-20261213-las-palmas-de-gran-canaria",
+   "title": "Domingos de música en el Mercado del Puerto",
+   "description": "Música en directo entre puestos.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-13T12:30:00+00:00",
+   "ends_at": "2026-12-13T14:00:00+00:00",
+   "all_day": false,
+   "venue": "Mercado del Puerto",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1406,
+   "lng": -15.4313,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-domingos-de-musica",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-domingos-de-musica"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "sesiones-palermicas-julia-rodriguez-20261213-las-palmas-de-gran-canaria",
+   "title": "Sesiones Palérmicas: Julia Rodríguez",
+   "description": "Folclore canario y latinoamericano.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "folclore",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-13T13:00:00+00:00",
+   "ends_at": "2026-12-13T14:30:00+00:00",
+   "all_day": false,
+   "venue": "Talleres Palermo",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-sesiones-palermicas-x-tp-julia-rodriguez",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-sesiones-palermicas-x-tp-julia-rodriguez"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "gran-pena-de-folclore-y-tango-argentino-20261213-las-palmas-de-gran-canaria",
+   "title": "Gran peña de folclore y tango argentino",
+   "description": "Música, baile y comida argentina.",
+   "category": "musica",
+   "subcategory": "folclore",
+   "tags": [
+    "baile",
+    "conciertos",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-13T14:30:00+00:00",
+   "ends_at": "2026-12-13T16:00:00+00:00",
+   "all_day": false,
+   "venue": "Buenos Aires Jazz Café (Vegueta)",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1012,
+   "lng": -15.4143,
+   "price_min": 6,
+   "price_max": 6,
+   "url": "https://calendarioeventos.com/evento/fiesta-gran-pena-de-folklore-y-tango-argentino",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiesta-gran-pena-de-folklore-y-tango-argentino"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "vivan-los-payasos-homenaje-sinfonico-20261213-telde",
+   "title": "«¡Vivan los payasos!»: homenaje sinfónico",
+   "description": "Homenaje a los Payasos de la Tele.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "infantil"
+   ],
+   "starts_at": "2026-12-13T18:00:00+00:00",
+   "ends_at": "2026-12-13T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Municipal Juan Ramón Jiménez",
+   "municipality": "Telde",
+   "lat": 27.9924,
+   "lng": -15.4192,
+   "price_min": 6,
+   "price_max": 6,
+   "url": "https://calendarioeventos.com/evento/musical-vivan-los-payasos",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/musical-vivan-los-payasos"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "danza-teatro-familiar-ta-20261213-las-palmas-de-gran-canaria",
+   "title": "Danza-teatro familiar: «Tá»",
+   "description": "Para público familiar.",
+   "category": "cultura",
+   "subcategory": "danza",
+   "tags": [
+    "baile",
+    "infantil"
+   ],
+   "starts_at": "2026-12-13T18:00:00+00:00",
+   "ends_at": "2026-12-13T18:35:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Guiniguada",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1019,
+   "lng": -15.4153,
+   "price_min": 6,
+   "price_max": 6,
+   "url": "https://calendarioeventos.com/evento/danza-ta",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/danza-ta"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "musical-familiar-en-busca-de-la-magia-20261213-galdar",
+   "title": "Musical familiar: «En busca de la magia»",
+   "description": "Musical fantástico.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro",
+    "infantil"
+   ],
+   "starts_at": "2026-12-13T18:30:00+00:00",
+   "ends_at": "2026-12-13T20:00:00+00:00",
+   "all_day": false,
+   "venue": "Centro Cultural Guaires",
+   "municipality": "Gáldar",
+   "lat": 28.145,
+   "lng": -15.6503,
+   "price_min": 8,
+   "price_max": 8,
+   "url": "https://calendarioeventos.com/evento/teatro-en-busca-de-la-magia",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/teatro-en-busca-de-la-magia"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "kike-perez-humor-20-27-20261213-las-palmas-de-gran-canaria",
+   "title": "Kike Pérez: «HUMOr 20.27»",
+   "description": "Espectáculo de humor.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro"
+   ],
+   "starts_at": "2026-12-13T19:00:00+00:00",
+   "ends_at": "2026-12-13T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Auditorio Alfredo Kraus",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1302,
+   "lng": -15.4467,
+   "price_min": 16,
+   "price_max": 16,
+   "url": "https://calendarioeventos.com/evento/humor-kike-perez-humor-20-27",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/humor-kike-perez-humor-20-27"
+    },
+    {
+     "name": "Auditorio Alfredo Kraus",
+     "url": "https://auditorioalfredokraus.es/evento/kike-perez-14"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "fiestas-de-agaete-procesion-y-encendido-navideno-20261213-agaete",
+   "title": "Fiestas de Agaete: procesión y encendido navideño",
+   "description": "Procesión, encendido de Navidad e inauguraciones artísticas.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "patrimonio"
+   ],
+   "starts_at": "2026-12-13T19:00:00+00:00",
+   "ends_at": "2026-12-13T23:00:00+00:00",
+   "all_day": false,
+   "venue": "Agaete",
+   "municipality": "Agaete",
+   "lat": 28.1003,
+   "lng": -15.6986,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/fiestas-inmaculada-concepcion-de-agaete-13-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/fiestas-inmaculada-concepcion-de-agaete-13-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-agricola-y-artesanal-de-san-mateo-20261212-vega-de-san-mateo",
+   "title": "Mercado Agrícola y Artesanal de San Mateo",
+   "description": "El mercado más grande de la isla: productos de la tierra, quesos y artesanía. Horario de invierno sin confirmar.",
+   "category": "mercadillos",
+   "subcategory": "agricola",
+   "tags": [
+    "mercadillos",
+    "gastronomia",
+    "campo"
+   ],
+   "starts_at": "2026-12-12T08:00:00+00:00",
+   "ends_at": "2026-12-12T14:00:00+00:00",
+   "all_day": true,
+   "venue": "Mercado de Vega de San Mateo",
+   "municipality": "Vega de San Mateo",
+   "lat": 28.011,
+   "lng": -15.533,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://api.medianias.org/storage/37/xXDXfgPyu764AOik.pdf",
+   "sources": [
+    {
+     "name": "Mercados Tradicionales Medianías",
+     "url": "https://api.medianias.org/storage/37/xXDXfgPyu764AOik.pdf"
+    },
+    {
+     "name": "mercadillos.org",
+     "url": "https://mercadillos.org/es/vega-de-san-mateo/mercado-de-san-mateo"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-agricola-y-artesanal-de-san-mateo-20261213-vega-de-san-mateo",
+   "title": "Mercado Agrícola y Artesanal de San Mateo",
+   "description": "El mercado más grande de la isla: productos de la tierra, quesos y artesanía. Horario de invierno sin confirmar.",
+   "category": "mercadillos",
+   "subcategory": "agricola",
+   "tags": [
+    "mercadillos",
+    "gastronomia",
+    "campo"
+   ],
+   "starts_at": "2026-12-13T08:00:00+00:00",
+   "ends_at": "2026-12-13T14:00:00+00:00",
+   "all_day": true,
+   "venue": "Mercado de Vega de San Mateo",
+   "municipality": "Vega de San Mateo",
+   "lat": 28.011,
+   "lng": -15.533,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://api.medianias.org/storage/37/xXDXfgPyu764AOik.pdf",
+   "sources": [
+    {
+     "name": "Mercados Tradicionales Medianías",
+     "url": "https://api.medianias.org/storage/37/xXDXfgPyu764AOik.pdf"
+    },
+    {
+     "name": "mercadillos.org",
+     "url": "https://mercadillos.org/es/vega-de-san-mateo/mercado-de-san-mateo"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-agricola-de-santa-brigida-20261211-santa-brigida",
+   "title": "Mercado Agrícola de Santa Brígida",
+   "description": "Mercado agrícola y artesanal con productores locales.",
+   "category": "mercadillos",
+   "subcategory": "agricola",
+   "tags": [
+    "mercadillos",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-11T14:00:00+00:00",
+   "ends_at": "2026-12-11T20:00:00+00:00",
+   "all_day": false,
+   "venue": "Mercado de Santa Brígida",
+   "municipality": "Santa Brígida",
+   "lat": 28.032,
+   "lng": -15.501,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://api.medianias.org/storage/37/xXDXfgPyu764AOik.pdf",
+   "sources": [
+    {
+     "name": "Mercados Tradicionales Medianías",
+     "url": "https://api.medianias.org/storage/37/xXDXfgPyu764AOik.pdf"
+    },
+    {
+     "name": "mercadillos.org",
+     "url": "https://mercadillos.org/es/santa-brigida/mercadillo-santa-brigida"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-agricola-de-santa-brigida-20261212-santa-brigida",
+   "title": "Mercado Agrícola de Santa Brígida",
+   "description": "Mercado agrícola y artesanal con productores locales.",
+   "category": "mercadillos",
+   "subcategory": "agricola",
+   "tags": [
+    "mercadillos",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-12T08:00:00+00:00",
+   "ends_at": "2026-12-12T20:00:00+00:00",
+   "all_day": false,
+   "venue": "Mercado de Santa Brígida",
+   "municipality": "Santa Brígida",
+   "lat": 28.032,
+   "lng": -15.501,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://api.medianias.org/storage/37/xXDXfgPyu764AOik.pdf",
+   "sources": [
+    {
+     "name": "Mercados Tradicionales Medianías",
+     "url": "https://api.medianias.org/storage/37/xXDXfgPyu764AOik.pdf"
+    },
+    {
+     "name": "mercadillos.org",
+     "url": "https://mercadillos.org/es/santa-brigida/mercadillo-santa-brigida"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-agricola-de-santa-brigida-20261213-santa-brigida",
+   "title": "Mercado Agrícola de Santa Brígida",
+   "description": "Mercado agrícola y artesanal. Hoy con mercadillo navideño.",
+   "category": "mercadillos",
+   "subcategory": "agricola",
+   "tags": [
+    "mercadillos",
+    "gastronomia"
+   ],
+   "starts_at": "2026-12-13T08:00:00+00:00",
+   "ends_at": "2026-12-13T14:00:00+00:00",
+   "all_day": false,
+   "venue": "Mercado de Santa Brígida",
+   "municipality": "Santa Brígida",
+   "lat": 28.032,
+   "lng": -15.501,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://mercadillos.org/es/santa-brigida/mercadillo-santa-brigida",
+   "sources": [
+    {
+     "name": "mercadillos.org",
+     "url": "https://mercadillos.org/es/santa-brigida/mercadillo-santa-brigida"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercadillo-dominical-de-teror-20261213-teror",
+   "title": "Mercadillo dominical de Teror",
+   "description": "Junto a la Basílica del Pino: chorizo de Teror, dulces y artesanía.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "gastronomia",
+    "patrimonio"
+   ],
+   "starts_at": "2026-12-13T09:00:00+00:00",
+   "ends_at": "2026-12-13T15:00:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de Nuestra Señora del Pino",
+   "municipality": "Teror",
+   "lat": 28.06,
+   "lng": -15.5475,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://mercadillos.org/es/gran-canaria/domingo",
+   "sources": [
+    {
+     "name": "mercadillos.org",
+     "url": "https://mercadillos.org/es/gran-canaria/domingo"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercadillo-de-artesania-y-cultura-de-vegueta-20261213-las-palmas-de-gran-canaria",
+   "title": "Mercadillo de Artesanía y Cultura de Vegueta",
+   "description": "Artesanía canaria y productos locales.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "cultura"
+   ],
+   "starts_at": "2026-12-13T08:00:00+00:00",
+   "ends_at": "2026-12-13T14:00:00+00:00",
+   "all_day": true,
+   "venue": "Plaza del Pilar Nuevo (Vegueta)",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1008,
+   "lng": -15.4136,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://mercadillos.org/es/gran-canaria/domingo",
+   "sources": [
+    {
+     "name": "mercadillos.org",
+     "url": "https://mercadillos.org/es/gran-canaria/domingo"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mercado-de-navidad-del-parque-del-sur-20261206-san-bartolome-de-tirajana",
+   "title": "Mercado de Navidad del Parque del Sur",
+   "description": "Mercado navideño diario de 10:00 a 20:00, hasta el 4 de enero.",
+   "category": "mercadillos",
+   "subcategory": "artesania",
+   "tags": [
+    "mercadillos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-06T10:00:00+00:00",
+   "ends_at": "2027-01-04T20:00:00+00:00",
+   "all_day": true,
+   "venue": "Parque del Sur (Maspalomas)",
+   "municipality": "San Bartolomé de Tirajana",
+   "lat": 27.762,
+   "lng": -15.581,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/inauguracion-mercado-de-navidad-parque-del-sur",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/inauguracion-mercado-de-navidad-parque-del-sur"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "documental-el-canton-de-oriente-a-orillas-del-guayadeque-20261214-ingenio",
+   "title": "Documental: «El Cantón de Oriente, a orillas del Guayadeque»",
+   "description": "Presentación del documental.",
+   "category": "cultura",
+   "subcategory": "cine",
+   "tags": [
+    "cine",
+    "patrimonio",
+    "campo"
+   ],
+   "starts_at": "2026-12-14T18:00:00+00:00",
+   "ends_at": "2026-12-14T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Fundación Nanino Díaz Cutillas",
+   "municipality": "Ingenio",
+   "lat": 27.9206,
+   "lng": -15.4366,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/presentacion-documental-el-cantón-de-oriente-a-orillas-del-guayadeque",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/presentacion-documental-el-cantón-de-oriente-a-orillas-del-guayadeque"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "las-senas-del-vestir-canario-20261214-las-palmas-de-gran-canaria",
+   "title": "«Las señas del vestir canario»",
+   "description": "Charla sobre la indumentaria tradicional canaria.",
+   "category": "charlas",
+   "subcategory": "charla",
+   "tags": [
+    "charlas",
+    "patrimonio",
+    "folclore"
+   ],
+   "starts_at": "2026-12-14T18:30:00+00:00",
+   "ends_at": "2026-12-14T20:00:00+00:00",
+   "all_day": false,
+   "venue": "Biblioteca Pública del Estado",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1052,
+   "lng": -15.4166,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/presentacion-las-senas-del-vestir-canario",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/presentacion-las-senas-del-vestir-canario"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "visita-guiada-los-letreros-de-balos-20261215-santa-lucia-de-tirajana",
+   "title": "Visita guiada: Los Letreros de Balos",
+   "description": "5,5 km hasta el yacimiento de grabados. Plazas limitadas.",
+   "category": "caminatas",
+   "subcategory": "patrimonio",
+   "tags": [
+    "patrimonio",
+    "senderismo"
+   ],
+   "starts_at": "2026-12-15T10:00:00+00:00",
+   "ends_at": "2026-12-15T13:00:00+00:00",
+   "all_day": false,
+   "venue": "Balos",
+   "municipality": "Santa Lucía de Tirajana",
+   "lat": 27.847,
+   "lng": -15.443,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/visita-guiada-recuperando-memorias-en-los-letreros-de-balos",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/visita-guiada-recuperando-memorias-en-los-letreros-de-balos"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "musical-de-navidad-la-fabrica-del-grinch-20261215-arucas",
+   "title": "Musical de Navidad: «La fábrica del Grinch»",
+   "description": "Musical navideño.",
+   "category": "cultura",
+   "subcategory": "teatro",
+   "tags": [
+    "teatro",
+    "infantil",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-15T18:30:00+00:00",
+   "ends_at": "2026-12-15T20:00:00+00:00",
+   "all_day": false,
+   "venue": "Nuevo Teatro Viejo",
+   "municipality": "Arucas",
+   "lat": 28.1196,
+   "lng": -15.5233,
+   "price_min": null,
+   "price_max": null,
+   "url": "https://calendarioeventos.com/evento/musical-el-musical-de-navidad-la-fabrica-de-grinch",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/musical-el-musical-de-navidad-la-fabrica-de-grinch"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "apertura-de-la-2-a-muestra-internacional-canarias-documental-20261215-las-palmas-de-gran-canaria",
+   "title": "Apertura de la 2.ª Muestra Internacional Canarias Documental",
+   "description": "Proyecciones y homenaje.",
+   "category": "cultura",
+   "subcategory": "cine",
+   "tags": [
+    "cine",
+    "cultura"
+   ],
+   "starts_at": "2026-12-15T19:00:00+00:00",
+   "ends_at": "2026-12-15T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Teatro Guiniguada",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1019,
+   "lng": -15.4153,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/acto-de-apertura-de-la-2-muestra-internacional-de-cine-canarias-documental",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/acto-de-apertura-de-la-2-muestra-internacional-de-cine-canarias-documental"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "documental-diaspora-afrouruguayos-en-espana-candombe-20261215-las-palmas-de-gran-canaria",
+   "title": "Documental «Diáspora: afrouruguayos en España» + candombe",
+   "description": "Proyección, coloquio y candombe en directo.",
+   "category": "cultura",
+   "subcategory": "cine",
+   "tags": [
+    "cine",
+    "baile",
+    "cultura",
+    "museos"
+   ],
+   "starts_at": "2026-12-15T19:00:00+00:00",
+   "ends_at": "2026-12-15T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Casa de Colón",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1014,
+   "lng": -15.415,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/documental-diaspora-afrouruguayos-en-espana",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/documental-diaspora-afrouruguayos-en-espana"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "visita-guiada-musical-a-la-exposicion-mar-de-isla-20261215-las-palmas-de-gran-canaria",
+   "title": "Visita guiada musical a la exposición «Mar de isla»",
+   "description": "Literatura, senderismo y música en la exposición.",
+   "category": "cultura",
+   "subcategory": "museos",
+   "tags": [
+    "exposiciones",
+    "conciertos",
+    "literatura"
+   ],
+   "starts_at": "2026-12-15T19:00:00+00:00",
+   "ends_at": "2026-12-15T21:00:00+00:00",
+   "all_day": false,
+   "venue": "Fundación MAPFRE Canarias",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1018,
+   "lng": -15.4143,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/visita-guiada-tematica-de-musica-mar-de-isla",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/visita-guiada-tematica-de-musica-mar-de-isla"
+    },
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/visita-guiada-exposicion-mar-de-isla"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "cine-experimental-muestra-vega-de-agua-20261215-las-palmas-de-gran-canaria",
+   "title": "Cine experimental: muestra Vega de Agua",
+   "description": "Proyección de cine experimental.",
+   "category": "cultura",
+   "subcategory": "cine",
+   "tags": [
+    "cine"
+   ],
+   "starts_at": "2026-12-15T19:00:00+00:00",
+   "ends_at": "2026-12-15T20:30:00+00:00",
+   "all_day": false,
+   "venue": "CCA Gran Canaria",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/muestra-de-cine-experimental-vega-de-agua",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/muestra-de-cine-experimental-vega-de-agua"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mogan-en-navidad-concierto-y-festival-de-musica-20261215-mogan",
+   "title": "Mogán en Navidad: concierto y festival de música",
+   "description": "Concierto navideño.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "fiestas"
+   ],
+   "starts_at": "2026-12-15T19:00:00+00:00",
+   "ends_at": "2026-12-15T21:00:00+00:00",
+   "all_day": false,
+   "venue": "Mogán",
+   "municipality": "Mogán",
+   "lat": 27.817,
+   "lng": -15.763,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/mogan-navidad-2026-15-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/mogan-navidad-2026-15-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "mogan-en-navidad-cabalgata-y-abubukaka-20261216-mogan",
+   "title": "Mogán en Navidad: cabalgata y Abubukaka",
+   "description": "Pasacalles navideño y el espectáculo del 20.º aniversario de Abubukaka.",
+   "category": "fiestas",
+   "subcategory": "fiesta",
+   "tags": [
+    "fiestas",
+    "teatro"
+   ],
+   "starts_at": "2026-12-16T19:00:00+00:00",
+   "ends_at": "2026-12-16T22:30:00+00:00",
+   "all_day": false,
+   "venue": "Mogán",
+   "municipality": "Mogán",
+   "lat": 27.817,
+   "lng": -15.763,
+   "price_min": 3,
+   "price_max": 3,
+   "url": "https://calendarioeventos.com/evento/mogan-navidad-2026-16-de-diciembre",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/mogan-navidad-2026-16-de-diciembre"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "concierto-de-navidad-en-la-plaza-de-santa-ana-20261216-las-palmas-de-gran-canaria",
+   "title": "Concierto de Navidad en la Plaza de Santa Ana",
+   "description": "Concierto navideño al aire libre.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "fiestas",
+    "patrimonio"
+   ],
+   "starts_at": "2026-12-16T19:00:00+00:00",
+   "ends_at": "2026-12-16T20:30:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de Santa Ana, Vegueta",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1011,
+   "lng": -15.4139,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-de-navidad-en-santa-ana",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-de-navidad-en-santa-ana"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "ciclo-canarias-documental-20261217-las-palmas-de-gran-canaria",
+   "title": "Ciclo Canarias Documental",
+   "description": "Cine documental (también el día 16).",
+   "category": "cultura",
+   "subcategory": "cine",
+   "tags": [
+    "cine"
+   ],
+   "starts_at": "2026-12-17T18:00:00+00:00",
+   "ends_at": "2026-12-17T19:30:00+00:00",
+   "all_day": false,
+   "venue": "Biblioteca Pública del Estado",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1052,
+   "lng": -15.4166,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/canarias-documental-biblioteca-publica-del-estado",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/canarias-documental-biblioteca-publica-del-estado"
+    }
+   ],
+   "conflicts": null
+  },
+  {
+   "id": "inauguracion-del-mubea-el-nuevo-museo-de-bellas-artes-20261217-las-palmas-de-gran-canaria",
+   "title": "Inauguración del MUBEA, el nuevo Museo de Bellas Artes",
+   "description": "Apertura del museo con música, lectura dramatizada y visita a «Nace el museo que cuenta quiénes somos».",
+   "category": "cultura",
+   "subcategory": "museos",
+   "tags": [
+    "museos",
+    "exposiciones",
+    "cultura",
+    "conciertos"
+   ],
+   "starts_at": "2026-12-17T19:00:00+00:00",
+   "ends_at": "2026-12-17T23:30:00+00:00",
+   "all_day": false,
+   "venue": "MUBEA Gran Canaria",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1235,
+   "lng": -15.4363,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/inauguracion-mubea-gran-canaria-museo-de-bellas-artes",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/inauguracion-mubea-gran-canaria-museo-de-bellas-artes"
+    },
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/inauguracion-nace-el-museo-que-cuenta-quienes-somos"
+    }
+   ],
+   "conflicts": "Ubicación aproximada en el mapa: la ficha no da la dirección."
+  },
+  {
+   "id": "las-navidades-del-nuevo-harry-potter-banda-sinfonica-20261217-las-palmas-de-gran-canaria",
+   "title": "«Las Navidades del nuevo Harry Potter»: Banda Sinfónica",
+   "description": "Concierto familiar de la Banda Sinfónica de Las Palmas con dos solistas.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos",
+    "fiestas",
+    "infantil"
+   ],
+   "starts_at": "2026-12-17T19:00:00+00:00",
+   "ends_at": "2026-12-17T21:30:00+00:00",
+   "all_day": false,
+   "venue": "Plaza de Santa Ana, Vegueta",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1011,
+   "lng": -15.4139,
+   "price_min": 0,
+   "price_max": 0,
+   "url": "https://calendarioeventos.com/evento/concierto-las-navidades-del-nuevo-harry-potter",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-las-navidades-del-nuevo-harry-potter"
+    },
+    {
+     "name": "LPA Cultura",
+     "url": "https://www.lpacultura.com/events/concierto-navideno"
+    }
+   ],
+   "conflicts": "LPA Cultura indica las 19:00 y calendarioeventos las 20:00."
+  },
+  {
+   "id": "la-local-jazz-band-20261217-las-palmas-de-gran-canaria",
+   "title": "La Local Jazz Band",
+   "description": "Jazz en directo.",
+   "category": "musica",
+   "subcategory": "conciertos",
+   "tags": [
+    "conciertos"
+   ],
+   "starts_at": "2026-12-17T20:30:00+00:00",
+   "ends_at": "2026-12-17T22:00:00+00:00",
+   "all_day": false,
+   "venue": "Buenos Aires Jazz Café (Vegueta)",
+   "municipality": "Las Palmas de Gran Canaria",
+   "lat": 28.1012,
+   "lng": -15.4143,
+   "price_min": 6,
+   "price_max": 6,
+   "url": "https://calendarioeventos.com/evento/concierto-la-local-jazz-band",
+   "sources": [
+    {
+     "name": "calendarioeventos",
+     "url": "https://calendarioeventos.com/evento/concierto-la-local-jazz-band"
+    }
+   ],
+   "conflicts": null
+  }
+ ]
+}

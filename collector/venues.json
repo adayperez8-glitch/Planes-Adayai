@@ -243,5 +243,80 @@
   "municipality": "Moya",
   "lat": 28.1109,
   "lng": -15.5833
+ },
+ "Parque Santa Catalina": {
+  "municipality": "Las Palmas de Gran Canaria",
+  "lat": 28.141,
+  "lng": -15.4307
+ },
+ "Plaza de Santiago (Gáldar)": {
+  "municipality": "Gáldar",
+  "lat": 28.1449,
+  "lng": -15.6549
+ },
+ "Plaza de San Gregorio": {
+  "municipality": "Telde",
+  "lat": 27.999,
+  "lng": -15.4179
+ },
+ "Caldera de los Marteles": {
+  "municipality": "Valsequillo",
+  "lat": 27.958,
+  "lng": -15.539
+ },
+ "Casco de Santa Lucía": {
+  "municipality": "Santa Lucía de Tirajana",
+  "lat": 27.9115,
+  "lng": -15.5406
+ },
+ "Playa del Hombre": {
+  "municipality": "Telde",
+  "lat": 27.974,
+  "lng": -15.383
+ },
+ "Playa del Confital": {
+  "municipality": "Las Palmas de Gran Canaria",
+  "lat": 28.159,
+  "lng": -15.438
+ },
+ "Parque Doramas": {
+  "municipality": "Las Palmas de Gran Canaria",
+  "lat": 28.117,
+  "lng": -15.43
+ },
+ "Centro Cultural Cicca": {
+  "municipality": "Las Palmas de Gran Canaria",
+  "lat": 28.1037,
+  "lng": -15.4155
+ },
+ "Fundación MAPFRE Canarias": {
+  "municipality": "Las Palmas de Gran Canaria",
+  "lat": 28.1018,
+  "lng": -15.4143
+ },
+ "Biblioteca Pública del Estado": {
+  "municipality": "Las Palmas de Gran Canaria",
+  "lat": 28.1052,
+  "lng": -15.4166
+ },
+ "Parque del Sur (Maspalomas)": {
+  "municipality": "San Bartolomé de Tirajana",
+  "lat": 27.762,
+  "lng": -15.581
+ },
+ "Restaurante Surkos (El Puertillo)": {
+  "municipality": "Arucas",
+  "lat": 28.138,
+  "lng": -15.526
+ },
+ "San Lorenzo": {
+  "municipality": "Las Palmas de Gran Canaria",
+  "lat": 28.08,
+  "lng": -15.47
+ },
+ "Plaza de San Juan (Telde)": {
+  "municipality": "Telde",
+  "lat": 27.9935,
+  "lng": -15.417
  }
 }

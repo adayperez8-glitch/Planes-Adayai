@@ -8,6 +8,7 @@ El recolector las recorre todas y contrasta los datos entre ellas. En la primera
   - Muestra 20 eventos por página: añade `&offset=20`, `&offset=40`… hasta cubrir el total ("1-20 de N").
   - Un sábado típico tiene más de 100 eventos. Prioriza la tarde/noche y descarta los de colegios, solo mayores, formación profesional y competiciones con inscripción.
   - Ficha de cada evento: `https://calendarioeventos.com/evento/<slug>`
+  - Ojo: a veces pone un evento un día antes. Si LPA Cultura u otra fuente oficial da otra fecha, usa la oficial y anótalo en `conflicts` (pasó el 11–12 dic con «Música en el corazón de Vegueta»).
 - Agendas generales de ocio de Gran Canaria y Canarias (prensa local, guías de ocio). → URLs: *(confirmar)*
 
 ## Instituciones
